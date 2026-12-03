@@ -1,126 +1,335 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Washek Program — Summer 2026</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>John Washek · Mechanical Engineering & Robotics</title>
+  <meta name="description" content="John Washek: Mechanical Engineering at the University of Michigan. Mechanisms, robotics, controls and the software that runs them.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+  <div class="grid-bg" aria-hidden="true"></div>
 
-  <header>
-    <div class="wrap">
-      <span class="site-name">The Washek Program</span>
-      <a href="#signup">Sign up</a>
-    </div>
+  <header class="nav">
+    <a href="#top" class="nav-logo">JW<span>.</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#apps">Apps</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
 
-  <main>
-
+  <main id="top">
     <!-- INTRO -->
-    <section class="intro">
-      <div class="wrap">
-        <h1>Kids Program Built For All.</h1>
-        <p>Sports, games, and arts. Small group — 20 kids max. About $10 an hour. Run by John and Luke Washek.</p>
+    <section class="intro" id="about">
+      <div class="intro-text">
+        <p class="eyebrow mono">// Mechanical Engineering · University of Michigan</p>
+        <h1>John Washek</h1>
+        <p class="tagline">Mechanical engineering student who designs, builds, and programs real hardware.</p>
+
+        <div class="about">
+          <p>I'm a junior at the University of Michigan studying mechanical engineering, originally from the Boston area. I like the part of engineering where an idea leaves the screen: modeling a mechanism in SolidWorks, making the parts, wiring it up, and tuning the code until it works.</p>
+          <p>Most of what's here comes from team design projects, a four-bar linkage and a slope-climbing robot, along with a few apps I've built on the side.</p>
+          <p>I'm looking for a <strong>summer 2027 internship</strong> in robotics, mechanical design, or defense.</p>
+        </div>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="assets/JohnWashek_Resume.pdf" target="_blank" rel="noopener">View resume</a>
+          <a class="btn" href="#projects">See projects</a>
+          <a class="btn" href="mailto:johnwash@umich.edu">Email me</a>
+        </div>
       </div>
+
+      <aside class="snapshot">
+        <h2 class="snapshot-title mono">Snapshot</h2>
+        <dl>
+          <dt>Education</dt>
+          <dd>B.S.E. Mechanical Engineering<br><span>University of Michigan</span></dd>
+          <dt>GPA</dt>
+          <dd class="big">4.0 <span>/ 4.0</span></dd>
+          <dt>Graduation</dt>
+          <dd>May 2028</dd>
+          <dt>Available</dt>
+          <dd>Summer 2027 · from May 17</dd>
+          <dt>Based</dt>
+          <dd>Boston, MA · Ann Arbor, MI</dd>
+          <dt>Focus</dt>
+          <dd>Robotics · Mechanisms · Controls · Defense</dd>
+        </dl>
+        <p class="snapshot-extra">Off the clock: captain in tennis (4× States) and golf, competitive diver, ceramics, art, and travel.</p>
+      </aside>
     </section>
 
-    <!-- ABOUT -->
-    <section class="about">
-      <div class="wrap">
-        <div class="about-cols">
-          <div>
-            <h2>Who we are</h2>
-            <p>John is a 21-year-old University of Michigan engineering student who has played sports his whole life. He has also spent much of his free time in the art department throughout high school and college, gaining experience in ceramics and freehand art. In addition, he has experience working as a lifeguard.</p>
-            <p>Luke is 18 years old and recently graduated from Newton North High School. He is headed to the University of Michigan this fall. He has several years of babysitting experience and has also coached youth sports, with a specialization in basketball.</p>
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <p class="eyebrow mono">01 / Hardware</p>
+        <h2>Engineering projects</h2>
+      </div>
+
+      <!-- Four-bar linkage -->
+      <article id="linkage" class="project">
+        <div class="project-media">
+          <div class="clip-frame clip-wide">
+            <video src="assets/videos/linkage-web.mp4" poster="assets/images/linkage-poster.jpg" controls muted playsinline preload="metadata"></video>
           </div>
-          <div>
-            <h2>What to expect</h2>
-            <ul class="expect-list">
-              <li>Different activities every day — basketball, touch football, baseball, backyard games</li>
-              <li>Creative arts and projects — drawing, painting, and more</li>
-              <li>Small groups with a maximum of 20 kids, always supervised</li>
-              <li>Flexible attendance — come on the days that work for you</li>
-            </ul>
+          <p class="media-caption mono">Competition run · middle section sped up</p>
+        </div>
+        <div class="project-body">
+          <p class="project-meta mono">MECHENG 350 · Sep 2026 – present · Team lead (5)</p>
+          <h3>DC Motor-Driven Four-Bar Linkage</h3>
+          <p class="lead">Designed, built, and tuned a motor-driven four-bar linkage that hits moving targets in a timed competition. Our run scored <strong>924 points</strong>, one of the highest scores of the year.</p>
+
+          <div class="result-row">
+            <div><strong>924</strong><span>competition points</span></div>
+            <div><strong>0.8 W</strong><span>simulated power (limit 1 W)</span></div>
+            <div><strong>850+</strong><span>scenarios simulated</span></div>
           </div>
+
+          <dl class="breakdown">
+            <dt>Design</dt>
+            <dd>Optimized the linkage geometry in SolidWorks to reach the target zone while keeping torque and power low.</dd>
+            <dt>Analysis</dt>
+            <dd>Modeled motion and power in ADAMS: 0.8 W simulated demand, 20% under the 1 W limit.</dd>
+            <dt>Controls</dt>
+            <dd>Wrote Arduino C++ control software with encoder and photosensor feedback, and tuned direction-dependent PID gains.</dd>
+            <dt>Simulation</dt>
+            <dd>Built a Python simulation of target motion and linkage response across 850+ scenarios to optimize hit timing and avoid bad movement patterns.</dd>
+          </dl>
+
+          <div class="design-files">
+            <a class="df-slot df-ready" href="#adams"><span class="df-kind mono">ADAMS</span><span>Motion &amp; power analysis</span><em>see below ↓</em></a>
+            <a class="df-slot df-ready" href="#adams"><span class="df-kind mono">SolidWorks</span><span>3D assembly</span><em>see below ↓</em></a>
+            <a class="df-slot df-ready" href="#mfg"><span class="df-kind mono">Drawing</span><span>Input link drawing &amp; plan</span><em>see below ↓</em></a>
+          </div>
+
+          <ul class="tags">
+            <li>SolidWorks</li><li>ADAMS</li><li>Arduino C++</li><li>PID</li><li>Python</li><li>Encoders</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- ADAMS analysis for the linkage -->
+      <div id="adams" class="analysis">
+        <div class="analysis-head">
+          <p class="project-meta mono">Four-bar linkage · SolidWorks + ADAMS</p>
+          <h3>CAD, motion &amp; power analysis</h3>
+          <p class="lead">I modeled the linkage and the full competition board in SolidWorks. Before building, I simulated one full stroke of the linkage in ADAMS to check the motor stays under the 1 W power limit. The input link sweeps 90° in about half a second, and peak power comes out around <strong>0.75 W</strong>.</p>
+        </div>
+        <div class="analysis-grid">
+          <div class="clips">
+            <figure class="sim sim-cad" id="linkage-cad">
+              <video src="assets/videos/linkage-cad.mp4" poster="assets/images/linkage-cad-poster.jpg" autoplay muted loop playsinline></video>
+              <figcaption><strong>SolidWorks</strong> assembly of the linkage on the competition board</figcaption>
+            </figure>
+            <figure class="sim">
+              <video src="assets/videos/adams-sim.mp4" poster="assets/images/adams/adams-poster.jpg" autoplay muted loop playsinline></video>
+              <figcaption><strong>ADAMS</strong> simulation of one stroke</figcaption>
+            </figure>
+          </div>
+          <div class="graphs">
+            <figure class="graph">
+              <button class="graph-btn" data-full="assets/images/adams/power.png" aria-label="Enlarge power graph"><img src="assets/images/adams/power.png" alt="ADAMS plot of motor power versus time" loading="lazy"></button>
+              <figcaption><strong>Power</strong> peaks near 6.6 lbf·in/s (≈ 0.75 W), under the 1 W limit</figcaption>
+            </figure>
+            <figure class="graph">
+              <button class="graph-btn" data-full="assets/images/adams/torque.png" aria-label="Enlarge torque graph"><img src="assets/images/adams/torque.png" alt="ADAMS plot of input torque versus time" loading="lazy"></button>
+              <figcaption><strong>Input torque</strong> stays between 1.02 and 1.08 lbf·in</figcaption>
+            </figure>
+            <figure class="graph">
+              <button class="graph-btn" data-full="assets/images/adams/angle.png" aria-label="Enlarge angle graph"><img src="assets/images/adams/angle.png" alt="ADAMS plot of input link angle versus time" loading="lazy"></button>
+              <figcaption><strong>Input link angle</strong> sweeps 0° → 90° in about 0.52 s</figcaption>
+            </figure>
+            <figure class="graph">
+              <button class="graph-btn" data-full="assets/images/adams/velocity.png" aria-label="Enlarge angular velocity graph"><img src="assets/images/adams/velocity.png" alt="ADAMS plot of input link angular velocity versus time" loading="lazy"></button>
+              <figcaption><strong>Angular velocity</strong> ramps to ~350°/s, then back to a stop</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <!-- Drawings & manufacturing plan for the linkage -->
+      <div id="mfg" class="analysis analysis-follow">
+        <div class="analysis-head">
+          <p class="project-meta mono">Four-bar linkage · Input link drawing + manufacturing plan</p>
+          <h3>From drawing to shop floor</h3>
+          <p class="lead">I drew the input link in SolidWorks, with full dimensions, tolerances, and hole callouts, and the shop inspected and signed off on it. Its 11-step plan takes a 1/4" aluminum plate through the waterjet, then onto the mill in the linkage fixture to drill, tap, and ream the pivot holes.</p>
+        </div>
+        <div class="mfg-pair">
+          <figure class="graph">
+            <button class="graph-btn" data-full="assets/images/mfg/input-link-drawing.jpg" aria-label="Enlarge input link drawing"><img src="assets/images/mfg/input-link-drawing.jpg" alt="Engineering drawing of the aluminum input link, part P2" loading="lazy"></button>
+            <figcaption><strong>Drawing</strong> · 6061 aluminum, #10-24 tapped hole, Ø.3145 reamed pivot, 2:1 scale</figcaption>
+          </figure>
+          <figure class="graph">
+            <button class="graph-btn" data-full="assets/images/mfg/input-link-plan.jpg" aria-label="Enlarge input link manufacturing plan"><img src="assets/images/mfg/input-link-plan.jpg" alt="11-step manufacturing plan for the input link: waterjet, then mill to drill, tap, and ream" loading="lazy"></button>
+            <figcaption><strong>Manufacturing plan</strong> · waterjet profile, edge-find datums, center drill, drill and tap 10-24, ream to Ø.3145 at 100 rpm</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Robot -->
+      <article id="robot" class="project project-flip">
+        <div class="project-media">
+          <div class="clip-frame">
+            <video src="assets/videos/robot-arm.mp4" poster="assets/images/robot-poster.jpg" autoplay muted loop playsinline></video>
+            <span class="frame-label mono">Real build · lift arm test</span>
+          </div>
+          <div class="clip-frame clip-cad" id="robot-cad">
+            <video src="assets/videos/robot-cad.mp4" poster="assets/images/robot-cad-poster.jpg" autoplay muted loop playsinline></video>
+            <span class="frame-label mono">SolidWorks · lift arm motion study</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <p class="project-meta mono">MECHENG 250 · Jan – May 2026 · Subteam lead (5 of 20)</p>
+          <h3>Slope-Climbing Ring-Handling Robot</h3>
+          <p class="lead">A remote-controlled robot that climbed 30° and 45° slopes and picked up and dropped rings on inclined surfaces during final performance testing.</p>
+
+          <div class="result-row">
+            <div><strong>45°</strong><span>max slope climbed</span></div>
+            <div><strong>20</strong><span>students across teams</span></div>
+            <div><strong>5</strong><span>person subteam led</span></div>
+          </div>
+
+          <dl class="breakdown">
+            <dt>Design</dt>
+            <dd>Modeled parts and the full assembly in SolidWorks, ran a motion study of the lift arm, and produced manufacturable drawings with fit-critical dimensions.</dd>
+            <dt>Build</dt>
+            <dd>Iterated prototypes with 3D printing and machine shop tools (mill, lathe, drill press).</dd>
+            <dt>Verification</dt>
+            <dd>Checked tolerances and fit with calipers and micrometers to improve performance and reliability.</dd>
+            <dt>Leadership</dt>
+            <dd>Coordinated task delegation, weekly deadlines, budget tracking, and communication across teams.</dd>
+          </dl>
+
+          <div class="design-files">
+            <a class="df-slot df-ready" href="#robot-cad"><span class="df-kind mono">SolidWorks</span><span>Assembly &amp; motion study</span><em>see video ↑</em></a>
+          </div>
+
+          <ul class="tags">
+            <li>SolidWorks</li><li>Machining</li><li>3D printing</li><li>Engineering drawings</li><li>Team lead</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- APPS -->
+    <section id="apps" class="section">
+      <div class="section-head">
+        <p class="eyebrow mono">02 / Software</p>
+        <h2>Apps I've built: try them</h2>
+        <p class="section-sub">I also write software. These are two apps I built and use myself. Swipe through one, or read a book in the other.</p>
+      </div>
+
+      <div class="demos">
+        <!-- FuelLog -->
+        <div class="demo">
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+            <div class="carousel" id="fuellog-carousel" tabindex="0" aria-label="FuelLog screenshots">
+              <img src="assets/images/fuellog/1-today.jpg" alt="FuelLog Today screen with calorie ring and macros" draggable="false">
+              <img src="assets/images/fuellog/2-add.jpg" alt="Add food options: photo, describe, barcode, favorites, manual" draggable="false">
+              <img src="assets/images/fuellog/3-review.jpg" alt="AI breakdown of a chicken burrito bowl with editable items" draggable="false">
+              <img src="assets/images/fuellog/4-checkin.jpg" alt="Weekly check-in adjusting the calorie goal from weight trend" draggable="false">
+              <img src="assets/images/fuellog/5-trends.jpg" alt="Trends with daily calorie bars and weight trend line" draggable="false">
+              <img src="assets/images/fuellog/6-plan.jpg" alt="Personal plan with daily targets and timeline" draggable="false">
+            </div>
+            </div>
+          </div>
+          <div class="carousel-controls">
+            <button class="cc-btn" data-dir="-1" aria-label="Previous screen">‹</button>
+            <div class="cc-dots" id="fuellog-dots"></div>
+            <button class="cc-btn" data-dir="1" aria-label="Next screen">›</button>
+          </div>
+          <p class="cc-caption" id="fuellog-caption">Today: calories and macros at a glance</p>
+          <div class="demo-text">
+            <h3>FuelLog: AI Photo Calorie Tracker</h3>
+            <p>Take a photo of a meal and an AI vision model estimates the foods, portions, calories, and macros. You review and fix the result, and it saves to your daily log. It also scans barcodes, builds a personal plan, and adjusts your calorie goal each week from your weight trend.</p>
+            <ul class="tags"><li>React</li><li>TypeScript</li><li>OpenAI vision</li><li>IndexedDB</li><li>iPhone PWA</li></ul>
+          </div>
+        </div>
+
+        <!-- Reader -->
+        <div class="demo">
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+            <iframe class="phone-iframe" src="demos/reader/" title="Reader speed-reading app demo with The Great Gatsby" loading="lazy"></iframe>
+            </div>
+          </div>
+          <div class="carousel-controls">
+            <span class="live-pill mono">● Live demo. Press play.</span>
+          </div>
+          <p class="cc-caption">Loaded with <em>The Great Gatsby</em> (public domain)</p>
+          <div class="demo-text">
+            <h3>Reader: Speed-Reading App</h3>
+            <p>A speed-reading app that flashes one word at a time at your chosen speed, with a focus letter to keep your eye still, then lets you switch back to the full page. It imports PDF, EPUB, and TXT books, finds the chapters, and saves your place, all on the device.</p>
+            <ul class="tags"><li>React</li><li>TypeScript</li><li>PDF.js</li><li>EPUB parsing</li><li>PWA</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="more-builds">
+        <h4 class="mono">Also built</h4>
+        <div class="mb-row">
+          <div class="mb-item"><strong>AI compliance documentation app</strong><span>Electron · speech-to-text · PDF form filling</span></div>
+          <div class="mb-item"><strong>Firm website + automated newsletter</strong><span>HTML/CSS · automation</span></div>
+          <div class="mb-item"><strong>Color-analysis tool</strong><span>AI image analysis</span></div>
         </div>
       </div>
     </section>
 
-    <!-- SIGN UP -->
-    <section class="signup" id="signup">
-      <div class="wrap">
-        <h2>Sign up</h2>
-        <p class="signup-sub">Pick the dates you want, then fill in your info. I'll reach out to confirm. No payment needed now.</p>
-
-        <form id="signupForm" novalidate>
-
-          <div class="field-group">
-            <label>Pick your dates &amp; sessions</label>
-            <p class="field-hint">Click a date to pick sessions. Click multiple dates to sign up for more than one day.</p>
-            <div class="cal-layout">
-              <div class="calendar-wrap" id="calendarWrap"></div>
-              <div class="session-panel" id="sessionPanel">
-                <p class="session-placeholder">← Click a date to see sessions</p>
-              </div>
-            </div>
-            <div class="selected-dates" id="selectedDates">No dates selected</div>
-            <input type="hidden" id="daysInput" name="selected_dates" />
-          </div>
-
-          <div class="field-row">
-            <div class="field">
-              <label for="parentName">Your name</label>
-              <input type="text" id="parentName" name="parent_name" placeholder="Sarah Johnson" required />
-            </div>
-            <div class="field">
-              <label for="kidName">Kid's name</label>
-              <input type="text" id="kidName" name="kid_name" placeholder="Marcus" required />
-            </div>
-          </div>
-
-          <div class="field-row">
-            <div class="field">
-              <label for="parentEmail">Your email</label>
-              <input type="email" id="parentEmail" name="parent_email" placeholder="sarah@email.com" required />
-            </div>
-            <div class="field">
-              <label for="parentPhone">Your phone</label>
-              <input type="tel" id="parentPhone" name="parent_phone" placeholder="(555) 000-0000" required />
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="notes">Anything we should know? <span class="optional">Optional</span></label>
-            <textarea id="notes" name="notes" rows="2" placeholder="Allergies, schedule questions, etc."></textarea>
-          </div>
-
-          <button type="submit" id="submitBtn">
-            <span id="btnText">Send →</span>
-            <span id="btnLoading" hidden>Sending...</span>
-          </button>
-
-        </form>
-
-        <div id="successMsg" class="success" hidden>
-          <strong>You're on the list.</strong>
-          <p>We'll be in touch soon to confirm everything.</p>
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="section-head">
+        <p class="eyebrow mono">03 / Toolkit</p>
+        <h2>Skills</h2>
+      </div>
+      <div class="skills">
+        <div class="skill-group">
+          <h4>Design &amp; Analysis</h4>
+          <ul class="tags"><li>SolidWorks</li><li>ADAMS dynamics</li><li>MATLAB</li><li>Mechanism design</li><li>Engineering drawings</li></ul>
         </div>
-
+        <div class="skill-group">
+          <h4>Build &amp; Test</h4>
+          <ul class="tags"><li>Mill</li><li>Lathe</li><li>Drill press</li><li>3D printing</li><li>Soldering</li><li>Precision measurement</li><li>Prototyping</li><li>Troubleshooting</li></ul>
+        </div>
+        <div class="skill-group">
+          <h4>Controls &amp; Code</h4>
+          <ul class="tags"><li>Arduino C++</li><li>Python</li><li>PID control</li><li>Encoders / sensors</li><li>Robotic simulation</li><li>Excel</li><li>AI / API integration</li></ul>
+        </div>
+      </div>
+      <div class="coursework">
+        <h4>Relevant coursework</h4>
+        <p>Dynamics &amp; Vibrations · Design &amp; Manufacturing I–II · Solid Mechanics · Mechanical Behavior of Materials · Fluid Mechanics · Thermodynamics · Circuits · Differential Equations · Advanced Energy Solutions</p>
       </div>
     </section>
 
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <p class="eyebrow mono">04 / Contact</p>
+      <h2>Let's build something.</h2>
+      <p class="section-sub">Looking for summer 2027 internships in robotics, mechanical design, and defense. Available from May 2027.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="mailto:johnwash@umich.edu">johnwash@umich.edu</a>
+        <a class="btn" href="https://www.linkedin.com/in/john-washek" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="assets/JohnWashek_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <div class="wrap">
-      <span>The Washek Program · Summer 2026</span>
-      <a href="mailto:johnwashek9@gmail.com">johnwashek9@gmail.com</a> · <a href="mailto:Lukewashek15@gmail.com">Lukewashek15@gmail.com</a>
-    </div>
-  </footer>
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" aria-label="Close">×</button>
+    <img alt="">
+  </div>
 
-  <script src="script.js"></script>
+  <footer class="footer mono">© 2026 John Washek · Ann Arbor, MI</footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>

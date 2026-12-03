@@ -1,0 +1,3 @@
+import{t as e}from"./textBuilder-DAMIFa96.js";import{n as t,t as n}from"./chapterDetect-46sS__U_.js";function r(e){return e.replace(/\.[^.]+$/,``).replace(/[_-]+/g,` `).trim()}async function i(i){let a=(await i.text()).replace(/\r\n/g,`
+`).split(/\n{2,}/),o=[];for(let e of a){let r=e.trim();if(!r)continue;if(!r.includes(`
+`)&&t(r)){o.push({type:`chapter`,title:n(r)});continue}let i=r.replace(/\s*\n\s*/g,` `);o.push({type:`paragraph`,text:i})}let s=e(o);return{title:r(i.name),sourceType:`txt`,...s}}export{i as importTxt};

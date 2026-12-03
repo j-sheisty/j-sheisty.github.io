@@ -1,0 +1,1 @@
+var e=/^(chapter|part|book)\s+([0-9]+|[ivxlcdm]+|[a-z]+)\b/i,t=/^[A-Z][A-Z0-9 .,'’:-]{2,40}$/;function n(n){let r=n.trim();if(!r||r.length>60)return!1;if(e.test(r))return!0;if(t.test(r)&&/[A-Z]/.test(r)){let e=r.replace(/[^A-Za-z]/g,``);return e.length>=3&&e.length<=40}return!1}function r(e){return e.trim()}export{n,r as t};
